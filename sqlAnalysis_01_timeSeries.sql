@@ -1,3 +1,4 @@
+-- 時系列データ
 select
 	to_char(s.order_date, 'YYYY-MM') as "年月",
 	s.order_id,
