@@ -1,4 +1,5 @@
 -- RFM分析
+-- 全期間のデータを使用し、Recency:最新購入日、Frequency:購入回数、Monetary:購入金額合計の3項目に1～5のランクを付与
 with tbl1 as(
 	select
 		s.order_id,
